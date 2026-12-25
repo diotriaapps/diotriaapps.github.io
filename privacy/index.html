@@ -72,9 +72,9 @@
   section { margin-top: 34px; }
   h2 { font-size: 1.3rem; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
   p { margin: 12px 0 0; }
-  ul { margin: 12px 0 0; padding-left: 22px; }
+  ul, ol { margin: 12px 0 0; padding-left: 22px; }
   li { margin-top: 6px; }
-  a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 2px; }
+  a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 2px; overflow-wrap: anywhere; }
   footer { margin-top: 44px; color: var(--ink-soft); font-size: 0.9rem; }
   @media (prefers-color-scheme: dark) {
     h1 { background: var(--marker); }
@@ -84,10 +84,10 @@
 <body>
 <main>
   <h1>One Maths: Privacy Policy</h1>
-  <p class="by">By Diotria Apps. Last updated 9 December 2026.</p>
+  <p class="by">By Diotria Apps. Last updated 25 December 2026.</p>
 
   <div class="short">
-    <p>One Maths keeps your practice on your phone. We do not collect it. The app shows ads from Google AdMob, and Google collects some data to show them. There is no account and we run no tracking of our own.</p>
+    <p>One Maths keeps your practice on your phone. If you join the optional leaderboard, your name and leaderboard quiz results are saved on our server and others can see them. The app shows ads from Google AdMob, and Google collects some data to show them. You can <a href="#delete">delete your leaderboard data</a>.</p>
   </div>
 
   <section>
@@ -97,57 +97,88 @@
 
   <section>
     <h2>What One Maths saves on your phone</h2>
-    <p>How many questions you answered and got right, your times, your streak, your daily goal and other settings, and the name you typed, if you chose to type one. All of this stays on your phone. We never receive it.</p>
+    <p>How many questions you answered and got right, your times, your streak and streak freezes, which questions you saw lately, your daily goal and other settings, when you first opened the app on recent days (to time the practice reminder), what you bought to support the app, and the name you typed, if you typed one.</p>
+    <p>This is saved on your phone. We receive your name and your leaderboard quiz answers only if you join the leaderboard.</p>
   </section>
 
   <section>
-    <h2>What we do not collect</h2>
+    <h2>What we do not ask for</h2>
+    <p>One Maths does not ask for your email address, phone number, password or location. It does not access your contacts, photos, files, camera or microphone. We run no analytics or crash reporting of our own.</p>
+  </section>
+
+  <section>
+    <h2>The leaderboard</h2>
+    <p>The leaderboard is optional. If you join it, the app makes a small account for you with no email and no password. Our server is run by Supabase and is located in Japan. It keeps:</p>
     <ul>
-      <li>No account or sign in.</li>
-      <li>No email address or phone number.</li>
-      <li>No location.</li>
-      <li>No contacts, photos, files, camera or microphone.</li>
-      <li>No payments.</li>
-      <li>No analytics or crash reports of our own.</li>
+      <li>a random account ID and the name you choose,</li>
+      <li>the day you joined, when you last changed your name and the day you were last active,</li>
+      <li>your answers, score and time in the leaderboard quiz,</li>
+      <li>your places in the daily top 10,</li>
+      <li>your supporter heart, if you have one.</li>
     </ul>
-    <p>Your practice, your answers and your name are not sent to us or to any server. The only data that leaves your phone because of One Maths is the ad data described below.</p>
+    <p>When the app talks to the server, the server also receives your IP address, as any website does. We use this data to run the leaderboard, work out scores and places, and prevent misuse.</p>
+    <p><strong>What others can see:</strong> your name, your supporter heart, and your place and score on the board. Anyone who taps your name can also see how many days you finished in the top 3 and the top 10. Do not use a name that gives away anything you want to keep private.</p>
+    <p>A copy of the questions, your answers and the right answers is also saved on your phone for 14 days, so you can look at the solutions again.</p>
+  </section>
+
+  <section>
+    <h2>How long we keep leaderboard data</h2>
+    <ul>
+      <li>Answers, scores and times are kept for 14 days.</li>
+      <li>After that, only your top 10 places are kept, without scores, until you delete your profile.</li>
+      <li>A profile with no top 10 place and no supporter heart is removed after a year without activity.</li>
+      <li>An account without a leaderboard profile is removed after about 30 days.</li>
+    </ul>
+  </section>
+
+  <section id="delete">
+    <h2>How to delete your leaderboard data</h2>
+    <p><strong>In the app:</strong></p>
+    <ol>
+      <li>Open the leaderboard.</li>
+      <li>Tap <strong>My card</strong>.</li>
+      <li>Tap <strong>Delete my profile</strong>, then <strong>Delete for good</strong>.</li>
+    </ol>
+    <p><strong>If you no longer have the app:</strong> email <a href="mailto:diotriaapps@gmail.com?subject=Delete%20my%20One%20Maths%20data">diotriaapps@gmail.com</a> with the subject “Delete my One Maths data”. Tell us your leaderboard name and, as well as you can, the days you played and your scores or places, so we can find the right profile. We aim to delete it and reply within 7 days.</p>
+    <p>Your name, heart, scores, places and counts are deleted. In the app this happens at once, and the empty account behind them is removed within about 30 days.</p>
+  </section>
+
+  <section>
+    <h2>Support and payments</h2>
+    <p>You can support One Maths with a purchase. The payment is made through Google Play, and Google handles your payment details. We do not see or keep your card or UPI details. Google shows us order details, such as the order number, what was bought and the amount.</p>
   </section>
 
   <section>
     <h2>Ads</h2>
-    <p>One Maths is free and is paid for by ads. The ads come from Google AdMob. Google’s ad code runs inside the app and may collect:</p>
+    <p>One Maths is free and shows ads from Google AdMob. Buying One year or Forever removes the ads that appear on their own. Google’s ad code runs inside the app and may collect:</p>
     <ul>
       <li>your phone’s advertising ID (and an app set ID),</li>
       <li>your IP address, which Google may use to estimate the general area of your phone,</li>
       <li>how you interact with ads and the app, such as app launches, taps and video views,</li>
       <li>information about how the app and the ads perform.</li>
     </ul>
-    <p>Google uses this to show and measure ads, to keep ads relevant and to prevent fraud. We do not receive this data about you. From AdMob we only see summary reports, such as how many ads were shown and what they earned. Your practice, your answers and your name are never given to Google by One Maths.</p>
+    <p>Google uses this to show and measure ads, to keep ads relevant and to prevent fraud. We do not receive this data about you. From AdMob we only see summary reports, such as how many ads were shown and what they earned. One Maths never gives your practice, your answers or your name to Google for ads.</p>
     <p>Google handles this data under its own policies. You can read how at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> and in <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
-    <p>Banner ads appear on the main tabs, on result pages, and on lesson and number pages. A full-screen ad can appear after some finished rounds and after the Daily quiz. No ads appear while you answer questions or while numbers flash. We ask Google to show ads rated PG or milder.</p>
+    <p>Banner ads appear on some pages, and a full-screen ad can appear after some finished rounds and after the Daily quiz. You can also choose to watch a short video ad to earn a streak freeze. No ads appear while you answer questions. We ask Google to show ads rated PG or milder.</p>
   </section>
 
   <section>
     <h2>Your choices about ads</h2>
     <ul>
-      <li>Where the law requires it, for example in the European Economic Area and the United Kingdom, a Google form asks for your choice before ads load.</li>
+      <li>Where the law requires it, a Google form asks for your choice before ads load.</li>
       <li>You can reset or delete your advertising ID, and turn off ad personalisation, in your phone’s settings under Ads. Ads can still appear, but they will not be tailored to your device.</li>
     </ul>
   </section>
 
   <section>
-    <h2>Android backup</h2>
-    <p>If backup is turned on in your phone settings, Android may keep a copy of your saved practice data in your own Google account. Android and Google do this, not One Maths. It lets your practice come back when you install the app again. You can turn backup off in your phone settings.</p>
+    <h2>Notifications and vibration</h2>
+    <p>If you use the practice reminder, your phone shows it as a notification. The reminder is planned on your phone, and you can turn it off. The app also gives one short buzz when you submit an answer, which you can turn off on the You page.</p>
   </section>
 
   <section>
-    <h2>Vibration</h2>
-    <p>One Maths uses your phone’s vibration for one short buzz when you submit an answer. You can turn it off on the You page. The app does not ask for access to your location, contacts, photos, camera, microphone or files.</p>
-  </section>
-
-  <section>
-    <h2>Your choices about your data</h2>
-    <p>Clear history on the You page deletes your saved practice from your phone. Removing the app deletes it from the phone too, but a backup copy in your Google account can come back if you install the app again. To remove that copy, delete the backup in your Google account. We keep no copy of your practice, so there is nothing for us to delete or send back to you. For data that Google collects for ads, use the choices above and Google’s own controls.</p>
+    <h2>Android backup and clearing history</h2>
+    <p>If backup is turned on in your phone settings, Android may keep a copy of your saved app data in your own Google account. Android and Google do this, not One Maths. You can turn backup off in your phone settings.</p>
+    <p><strong>Clear history</strong> on the You page deletes your saved practice from your phone only. It does not delete your leaderboard profile. Removing the app deletes the data on the phone, but not your leaderboard profile or a backup in your Google account. A backup can come back if you install the app again, so delete it in your Google account if you want it gone.</p>
   </section>
 
   <section>
@@ -157,12 +188,12 @@
 
   <section>
     <h2>If this changes</h2>
-    <p>A later version may add sign in, purchases or more ad companies. Before that version is released, we will update this page and the Privacy page inside the app. We will say what is collected, why, who receives it and how to delete it. The date at the top shows when this page was last changed.</p>
+    <p>A later version that adds another way to sign in, more ad companies or anything else that sends information away will say so on this page. The date at the top shows when this page was last changed.</p>
   </section>
 
   <section>
     <h2>Questions and complaints</h2>
-    <p>If you have a question, a request about your data or a complaint, write to <a href="mailto:diotriaapps@gmail.com">diotriaapps@gmail.com</a>. We aim to reply within 7 days. We try to follow India’s Digital Personal Data Protection Act, 2023, where it applies.</p>
+    <p>If you have a question, a request about your data or a complaint, write to <a href="mailto:diotriaapps@gmail.com">diotriaapps@gmail.com</a>. If you write to us, we receive your email address and what you send, and use them to answer you. We aim to reply within 7 days. We try to follow India’s Digital Personal Data Protection Act, 2023, where it applies.</p>
   </section>
 
   <footer>© 2026 Diotria Apps</footer>
